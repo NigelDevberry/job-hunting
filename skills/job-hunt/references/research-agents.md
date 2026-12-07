@@ -28,7 +28,12 @@ competitors) be written by the same agent, so they stay consistent.
 > (give the source and date, and note whether it's from LinkedIn or official), and
 > remote / hybrid policy if stated.
 >
-> **## Notable History**: a bulleted timeline, oldest first, one line per
+> **## Notable History**: open with 2 or 3 sentences on what the history
+> means for a candidate applying now: stage and ownership (startup, private
+> equity, public, acquired), stability (recent layoffs, leadership turnover,
+> funding runway) and trajectory (growing, flat, shrinking). Facts that aren't
+> one event, such as "no disclosed funding rounds" or "no layoffs reported",
+> belong here. Then a bulleted timeline, oldest first, one line per
 > entry in the form `YYYY: event`: founding and founders, every funding round
 > you can find (amount, lead investor), acquisitions in either direction, IPO,
 > leadership changes, layoffs, major pivots. Recent layoffs and leadership
@@ -48,10 +53,11 @@ competitors) be written by the same agent, so they stay consistent.
 > Mention hardware, platform, or add-on modules if they're part of the
 > offering.
 >
-> **## Competitors**: name the 3–6 main competitors. One bullet each: name
-> (linked), and one line on how it compares (bigger or smaller, broader or
-> narrower, different customer). Close with 1–2 sentences: is {employer}
-> leading, challenging, or holding a niche, and what is its differentiator?
+> **## Competitors**: open with 1–2 sentences: is {employer} leading,
+> challenging, or holding a niche, and what is its differentiator? Then name
+> the 3–6 main competitors, one bullet each: name (linked), and one line on
+> how it compares (bigger or smaller, broader or narrower, different
+> customer).
 > Rely on analyst and comparison sources (G2, Capterra, industry reports,
 > "X vs Y" articles), not just the company's own claims, and say which you used.
 
@@ -67,7 +73,8 @@ competitors) be written by the same agent, so they stay consistent.
 > embed a job board such as Greenhouse, Lever, Ashby, or Workable. Prefer the
 > company's own posting URL over aggregators like LinkedIn or Indeed.
 >
-> Write **## Roles Considering** as bullets. Each bullet is a Markdown link
+> Write **## Roles Considering** as one sentence naming the best fit and
+> why, then bullets. Each bullet is a Markdown link
 > `[Role Title](posting URL)` followed by ` — location / remote · one-line note
 > on fit`. List the named role first (if one was given), then up to 4 other
 > roles that fit the candidate. Leave out roles that clearly don't fit.
@@ -96,6 +103,8 @@ still open." Otherwise use "No specific role was named."
 >   {employer} at {website}.
 > - Be concise. This is a pre-interview brief, not a report. Skip marketing
 >   language.
+> - Open each section with its takeaway, in 1 to 3 sentences of plain
+>   paragraph text, before any bullets.
 > - Don't write to any files or Drive.
 >
 > **Return format.** First your requested `##` section(s), exactly as they

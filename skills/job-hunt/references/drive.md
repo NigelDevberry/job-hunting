@@ -46,6 +46,28 @@ Use the Google Docs connector (`update_doc`) with the doc ID that
 3. **Spot-check** with `read_doc`: the Audit tab's first heading is `Run`, and
    the Meta tab is unchanged.
 
+## Styling the doc
+
+Once both tabs are written, style them in one pass:
+
+1. Save the doc's `read_doc` output to a file in your scratchpad directory.
+2. Run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/job-hunt/scripts/style_meta.py doc.json > requests.json`.
+3. Apply it with one `update_doc` call whose `requests` is the contents of
+   `requests.json`, with `writeControl.requiredRevisionId` set to the revision
+   you read. If the call is too large, split the requests by tab and send one
+   call per tab; each tab's requests only touch that tab.
+
+The script changes formatting only, never text. It relies on the template's
+structure: in the Meta tab, the first plain paragraph under each heading is
+the section's takeaway and becomes a shaded callout, so keep that paragraph
+first.
+
 If any step fails, leave the Meta doc as it is and report the error. Don't
 delete the doc and start again. The Meta doc created in this run is the only
-existing file job-hunt may edit, and only to add the Audit tab.
+existing file job-hunt may edit, and only to add the Audit tab and style it.
+
+One exception covers older Meta docs: when the user asks, job-hunt may
+restyle any Meta doc in an employer folder with the styling script. That
+changes formatting only. Any change to an older doc's text, such as moving a
+section's takeaway to the top, needs the user's approval of the exact change
+first.

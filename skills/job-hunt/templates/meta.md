@@ -17,7 +17,7 @@ here and add a matching brief in `../references/research-agents.md`.
 
 ## Notable History
 
-<When founded, funding rounds, acquisitions, IPOs, layoffs, etc.>
+<What does the company's history mean for someone applying now? Then: when founded, funding rounds, acquisitions, IPOs, layoffs, etc.>
 
 ## Products
 
@@ -35,8 +35,13 @@ here and add a matching brief in `../references/research-agents.md`.
 
 ## Formatting conventions
 
+Every section opens with its takeaway: a short paragraph of 1 to 3 sentences
+that answers the prompt, before any bullets. The styling script shows it as a
+shaded callout, so the user can skim the doc by reading only those. Then come
+the bullets that back it up.
+
 - **Summary of Company**: a short paragraph (3–5 sentences), then bullets for HQ / locations, team size, and remote policy if known.
-- **Notable History**: a bulleted timeline, oldest first, one event per bullet in the form `YYYY: event`, each with a source link.
+- **Notable History**: open with 2 or 3 sentences on what the history means for a candidate now: stage and ownership (startup, private equity, public, acquired), stability (recent layoffs, leadership turnover, funding runway) and trajectory (growing, flat, shrinking). Then a bulleted timeline, oldest first, one event per bullet in the form `YYYY: event`, each with a source link. Facts that aren't one event, such as "no disclosed funding rounds" or "no layoffs reported", go in the opening, not at the end of the timeline.
 - **Products**: one bullet per product: name, one line on what it does and who buys it. Start with one sentence answering the "one product or several?" prompt.
-- **Competitors**: one bullet per competitor: name, link, and one line on how it compares. Close with one or two sentences on where the employer sits (leader, challenger, or niche) and what sets it apart.
-- **Roles Considering**: bullets with the role title as a link to the posting. Optionally add a short note after a dash (location, level, or why it fits).
+- **Competitors**: open with one or two sentences on where the employer sits (leader, challenger, or niche) and what sets it apart. Then one bullet per competitor: name, link, and one line on how it compares.
+- **Roles Considering**: open with one sentence naming the best fit and why. Then bullets with the role title as a link to the posting. Optionally add a short note after a dash (location, level, or why it fits).

@@ -24,7 +24,7 @@ searching. Its skills work in your Google Drive "Job Applications" folder.
    - *Market*: products, competitors, positioning
    - *Roles*: open postings that fit the candidate, plus private notes for later interview prep
 4. **Assembles and checks the results**: cross-checks facts between agents, requires an inline source for every claim, and flags any gaps.
-5. **Writes the Meta doc**: always a new doc, created via HTML-to-Docs conversion, with two tabs:
+5. **Writes the Meta doc**: always a new doc, created via HTML-to-Docs conversion, then styled for skimming (each section opens with its takeaway in a shaded callout). It has two tabs:
    - **Meta**: the short, sourced brief.
    - **Audit**: everything behind it. For each agent: the searches it ran, the sources it read, the claims it kept and dropped, and why. Plus the conflicts and cuts made during assembly, and the plugin version that produced the doc.
 
@@ -66,6 +66,8 @@ shared/
 skills/
 ├── job-hunt/
 │   ├── SKILL.md                # entry point: the workflow
+│   ├── scripts/
+│   │   └── style_meta.py       # read_doc JSON -> formatting-only Docs requests (callouts, headings, spacing)
 │   ├── templates/
 │   │   ├── meta.md             # Meta tab sections and prompts (single source of truth)
 │   │   └── audit.md            # Audit tab structure
@@ -90,6 +92,7 @@ skills/
         └── drive.md            # Resume/ folder, dated versions, scope
 tests/
 ├── test_md_to_docs.py          # unit, golden and CLI tests for the script (stdlib unittest)
+├── test_style_meta.py          # classification and request tests for the Meta doc styler
 └── test_style_resume.py        # classification and request tests for the resume styler
 ```
 

@@ -23,6 +23,7 @@ for one, say so and offer to do it ad hoc.
 - `templates/audit.md` defines the Audit tab: the record of every search, source and claim behind the Meta doc, and what was cut and why.
 - `references/drive.md` covers this skill's Drive layout, the Meta doc, and adding the Audit tab. It builds on the plugin's shared Drive rules in `${CLAUDE_PLUGIN_ROOT}/shared/drive.md` (finding the root folder, employer folders, writing docs).
 - `${CLAUDE_PLUGIN_ROOT}/shared/scripts/md_to_docs.py` converts restricted Markdown into Google Docs API requests, so the Audit tab's formatting doesn't need hand-computed character positions.
+- `scripts/style_meta.py` styles the finished doc for reading: fonts, spacing, section headings, and each section's takeaway as a shaded callout. It changes formatting only.
 
 Read `templates/meta.md`, `templates/audit.md` and
 `references/research-agents.md` before you start.
@@ -91,7 +92,7 @@ only useful if it shows what the agents actually returned.
 ### 5. Write the Meta doc
 
 Following `references/drive.md`, create a new Meta doc in the employer
-folder, then add the Audit tab. Keep the template's headings exactly as
+folder, add the Audit tab, then style the doc. Keep the template's headings exactly as
 written so every employer's doc has the same structure.
 
 ### 6. Report back

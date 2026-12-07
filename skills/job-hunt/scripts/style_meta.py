@@ -38,7 +38,9 @@ RULE = "#c5dce1"
 CALLOUT_BG = "#eaf3f5"
 
 # A short label at the start of a bullet, up to its colon: "2015:", "HQ:".
-LABEL = re.compile(r"^[^:\[\]]{1,45}:(?=\s)")
+# Greedy, so a label with a colon inside ("Robo: The Sequel (digital):")
+# runs to its last colon within the first 45 characters.
+LABEL = re.compile(r"^[^\[\]]{1,45}:(?=\s)")
 
 
 def u16len(s: str) -> int:

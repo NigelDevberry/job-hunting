@@ -29,6 +29,7 @@ META_ROWS = [
     ("Products", "HEADING_2", False, 0),
     ("One product.", "NORMAL_TEXT", False, 0),
     ("Picker (core): picks boxes.", "NORMAL_TEXT", True, 0),
+    ("Robo: The Sequel (digital): a game.", "NORMAL_TEXT", True, 0),
     ("Competitors", "HEADING_2", False, 0),
     ("A niche challenger.", "NORMAL_TEXT", False, 0),
     ("Globex: much bigger.", "NORMAL_TEXT", True, 6),
@@ -135,7 +136,8 @@ class TestRequests(unittest.TestCase):
     def test_labels_and_leading_links_bold_in_meta(self):
         bold = {text_of(t["range"], self.doc) for t in self.kind("updateTextStyle", META)
                 if t["fields"] == "bold"}
-        self.assertEqual(bold, {"HQ:", "2015:", "Picker (core):", "Globex:", "Staff Engineer"})
+        self.assertEqual(bold, {"HQ:", "2015:", "Picker (core):", "Robo: The Sequel (digital):", "Globex:",
+                                "Staff Engineer"})
 
     def test_audit_labels_left_alone(self):
         self.assertFalse([t for t in self.kind("updateTextStyle", AUDIT) if t["fields"] == "bold"])

@@ -53,6 +53,13 @@ Drive converts the HTML to a native Google Doc. Use only tags that convert
 cleanly: `<h2>`, `<h3>`, `<p>`, `<ul>`/`<li>`, `<a href>`, `<strong>`,
 `<em>`. Don't add an `<h1>` title, because the doc title already names it.
 
+Watch dollar signs. Drive turns any two `$` in a paragraph with no whitespace
+between them into an equation: `$120,000–$150,000` becomes a garbled formula,
+and HTML entities and escapes don't stop it. Keep a space between every pair:
+write ranges as `$120,000 – $150,000` or `$120,000 to $150,000`. After
+creating the doc, read it back with `read_doc` and check that no paragraph
+contains an `equation` element.
+
 ## Writing formatted text into a doc or tab
 
 An HTML upload makes a one-tab doc. To write into a second tab, or into an

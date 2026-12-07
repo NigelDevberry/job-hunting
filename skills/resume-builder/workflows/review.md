@@ -22,10 +22,11 @@ Go through each check and record pass or fail, with the line it applies to.
 3. **Template.** Section order, headings, title lines and dates match `../templates/resume.md`. One column, no tables, no images.
 4. **Formatting.** Bold only where guidelines section 5 allows it, and nothing italic. If the doc looks unstyled, or the user asks, offer to restyle it in place (`../references/drive.md`).
 5. **Length.** Within the rule in guidelines section 5. Estimate at about 500 words a page, and say it's an estimate.
-6. **Bullets.** Results, not duties. Quantified where the sources have a number. The user's own actions, not "we". Credit goes to whoever built it, and scope isn't inflated (guidelines, section 6).
-7. **Voice.** No em dashes, no buzzwords or filler, no line the user wouldn't say out loud.
-8. **AI.** Tools are proven by a result, not listed by name.
-9. **Consistent.** Titles and dates match the sources. If only the work-history doc was used, remind the user to check them against LinkedIn.
+6. **Headline and summary.** Per "Headline and summary" in guidelines section 4: the headline is role titles only, with no level the user hasn't held. The summary is 2-3 short, general sentences, and every count of years is true of everything it describes.
+7. **Bullets.** One accomplishment per bullet, one or two lines. Results, not duties. Quantified where the sources have a number. Starts with a verb: no "I", "my" or "we". No vague intensity words, and no number the user isn't sure of. Credit goes to whoever built it, scope isn't inflated, and security work is described safely (guidelines, section 6).
+8. **Voice.** No em dashes, no buzzwords or filler, no line the user wouldn't say out loud.
+9. **AI.** Tools are proven by a result, not listed by name.
+10. **Consistent.** Titles and dates match the sources. If only the work-history doc was used, remind the user to check them against LinkedIn.
 
 ## Report
 

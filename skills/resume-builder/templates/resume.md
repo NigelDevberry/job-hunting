@@ -17,15 +17,15 @@ sizes, colors and spacing are applied afterwards by `${CLAUDE_PLUGIN_ROOT}/skill
 <p><a href="https://www.linkedin.com/in/handle">linkedin.com/in/handle</a> | <a href="https://github.com/handle">github.com/handle</a></p>
 
 <h2>Summary</h2>
-<p>Headline: the target roles and the one thing that sets the user apart.</p>
-<p>Two or three lines that back up the headline.</p>
+<p>Headline: the target role titles only.</p>
+<p>Two or three short sentences that back up the headline.</p>
 
 <h2>Experience</h2>
 <p><strong>Company</strong> | City, ST</p>
 <p>One line on what the company does.</p>
 <p><strong>Job Title</strong> | Mon YYYY - Mon YYYY</p>
 <ul>
-  <li>Verb, content and result, per the guidelines.</li>
+  <li>Verb, content and result, per the guidelines. One accomplishment, one or two lines.</li>
 </ul>
 <p><strong>Earlier Job Title</strong> | Mon YYYY - Mon YYYY</p>
 <ul>

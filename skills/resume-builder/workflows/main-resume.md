@@ -1,7 +1,7 @@
 # Workflow: main-resume
 
 Build the user's main resume, the role-agnostic one, fresh from their sources.
-Follow sections 3, 6 and 8 of the guidelines.
+Follow sections 3, 4, 6 and 8 of the guidelines.
 
 ## 1. Gather the sources
 
@@ -51,7 +51,9 @@ the sources don't answer:
 - any fact the latest main resume has for this role that the sources don't (guidelines, section 3);
 - for lead roles, who built each thing: the user, or a report they led (guidelines, section 6).
 
-Never fill a gap with a guess. A result with no number stays unquantified.
+Never fill a gap with a guess. A result with no number stays unquantified,
+but vague intensity words and numbers the user isn't sure of are cut
+(guidelines, section 6).
 
 Public facts about a company (its size, funding stage, acquisition date) may be
 looked up on the web when the user doesn't know them. Show what you found with
@@ -66,8 +68,8 @@ answers. If the user declines, keep the facts for step 6.
 
 Build the resume from `../templates/resume.md`:
 
-1. The headline and summary cover the confirmed target roles.
-2. Write each bullet as Verb + Content + Result (guidelines, section 6). Lead each recent role with an AI result where a true one exists.
+1. The headline and summary cover the confirmed target roles, per "Headline and summary" in guidelines section 4: role titles only, then 2-3 short, general sentences.
+2. Write each bullet as Verb + Content + Result, one accomplishment per bullet (guidelines, section 6). Lead each recent role with an AI result where a true one exists.
 3. Keep to the length rule. Cut the weakest bullets first, never a whole recent role.
 4. Carry over the latest main resume's edits (guidelines, section 3).
 5. Run the voice pass.

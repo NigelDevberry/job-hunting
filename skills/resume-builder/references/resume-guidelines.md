@@ -71,7 +71,7 @@ Older versions are never read.
 
 **The main resume** is one role-agnostic resume, for job boards and general
 applications. Its headline can name more than one role when they're
-neighbors (for example team lead and senior engineer). Roles far apart are a
+neighbors (for example team lead and backend engineer). Roles far apart are a
 job for tailoring.
 
 - **Add one line per employer on what the company does.** A job title alone tells the reader little.
@@ -89,12 +89,43 @@ What each section holds, and how it changes when a resume is tailored:
 | Section | When tailored | Contents and rules |
 |---|---|---|
 | **Contact header** | Fixed | Name, city/state, email, phone, LinkedIn URL. Add the user's location preference (for example "Open to remote"), because location is a knockout filter. LinkedIn near the top helps the knockout stage. Add a GitHub or portfolio link only if it shows real, current work. |
-| **Headline + summary** | Rewritten | 2-3 lines. On the main resume, they cover the user's target roles. On a tailored copy, they're written for the posting. |
+| **Headline + summary** | Rewritten | The target role titles, then 2-3 short sentences (see "Headline and summary" below). On the main resume, they cover the user's target roles. On a tailored copy, they're written for the posting. |
 | **Experience** | Selected | Choose and order the bullets that match the posting. Goes **above education** unless the user is a recent graduate; hiring managers value relevant experience over formal education. |
 | **Skills** | Selected | Choose the skills the target roles or posting care about. Group them; the field file names the groups. Write out each acronym once, as in "Amazon Web Services (AWS)". List only what the user used hands-on and would be happy to be quizzed on. A tool their team used while they managed it belongs in a bullet, where they can speak to it, not in Skills. Drop dated or basic skills (office software, long-retired frameworks) unless a posting asks for them. |
 | **Education / certs** | Light edit | Leave GPA off unless the user graduated in the last 3 years or the posting asks for it. |
 | **Projects** | Selected | Use it to show skills the work history doesn't yet prove, especially AI (section 8). Link to inspectable proof such as GitHub. |
 | **Optional** (awards, publications, volunteering) | Selected | Include one only if it shows something the target roles need, or the posting asks for it. |
+
+### Headline and summary
+
+**The headline is the target role titles, and nothing else.** A clause
+tacked onto the titles ("...who drives innovation at scale") reads weak. What
+sets the user apart goes in the summary.
+
+- **Keep the level neutral on the main resume.** Leave out "Senior" or "Junior" unless the user asks for it: the reader anchors on the first level they see. Never use a level the user hasn't held, such as "Staff" or "Principal".
+- Example: "Mobile Engineering Manager and iOS Engineer"
+
+**The summary is 2-3 short sentences**, in this order:
+
+1. **Years, specialty, leadership.** Short and to the point: "11 years building iOS apps, the last 4 managing a team."
+2. **The career arc**, with at most one standout number.
+3. **What sets the user apart**, in general terms.
+
+Rules:
+
+- **A count of years must be true of everything it describes.** Wrong: "11 years of engineering management" when the user managed for 4. State the leadership years separately.
+- **One number per idea.** Pick the strongest; revenue or user growth usually beats headcount. The full detail stays in the company line or the bullets.
+- **Keep it general.** Specific results (a crash rate cut in half, hours saved) stay in the bullets.
+- **No filler.** Cut any sentence most candidates could write, such as "I'm passionate about building great products."
+- **Don't repeat the headline.** Each line adds something new.
+- **Scope words read naturally.** "Teams across the company" is fine when it's accurate. Exact counts go in the bullets, and the user should be ready to explain the scope in an interview.
+- **"I" is fine in the summary**, never in bullets.
+
+Example:
+
+> **Mobile Engineering Manager and iOS Engineer**
+>
+> 11 years building iOS apps, the last 4 managing a team. I helped take Acme Robotics' companion app from 50,000 to 2 million monthly users. I'm known for turning crash reports into fixes fast, and for growing junior engineers into project leads.
 
 ## 5. Format and length
 
@@ -116,18 +147,27 @@ and its scope (team, system, budget), and the outcome.
 
 Rules:
 
+- **One accomplishment per bullet.** One sentence where possible, one or two lines (about 15-30 words). Readers skim the first words of each bullet, so a second idea in the same bullet gets missed. Give it its own bullet, or cut it.
+  - Too long: "Rebuilt the order export in Python, cutting run time from 40 minutes to 4. Mentored 2 interns. Wrote the team's on-call runbook." That's three bullets.
 - **Quantify impact.** Quantified results get more interviews than a list of responsibilities.
 - **Results, not duties.**
   - Bad: "Responsible for planning social media campaigns"
   - Good: "Drove a 30% year-over-year increase in short-form views within 2 months"
 - **Metrics are more than revenue**: time saved, speed, scale, accuracy, error rate, team size. The field file lists the metrics that profession uses.
 - To find metrics, ask the user clarifying questions for each experience rather than guessing.
+- **Use only numbers the user is sure of.** A guessed range ("maybe 10-20 people") stays off the resume. A firm minimum ("at least 3 teams") can be used as the number.
+- **Cut vague claims.** A result with no number can stay when it's checkable ("shipped on time"). Words that only add intensity ("sharply", "dramatically", "greatly") with nothing behind them get cut, along with the claim they carry if nothing else is left.
+  - Wrong: "Improved onboarding dramatically."
+  - Right: "Rewrote the onboarding guide and paired with each new hire through their first week."
 - **When rewriting a bullet, never add or change a fact or number.**
-- **Name the user's own actions.** Don't hide behind "we".
+- **Start with the verb.** No "I", "my" or "we" in bullets: "Coached the team...", not "Coached my team...". Name the user's own actions rather than hiding behind the team.
 - **Credit the builder.** A lead or manager gets credit for what they did (led, coached, got approved, had the team build), never for work a report did. Ask who built it when the sources don't say.
   - Wrong: "Built the inventory forecasting service." (a report built it)
   - Right: "Coached a direct report through building the inventory forecasting service, and got it prioritized."
+  - When the user set up the conditions and others built the results (hack days, a mentoring program), claim the program and show what came of it, credited to the people who built it: "Started monthly hack days, leading to engineer-built tools such as a test-data generator." Never claim the tools themselves.
 - **Don't inflate scope.** Say how many teams the user led, separately from the teams they worked across. Cross-team work isn't managing those teams.
+  - On a multi-team project, name the part the user led: "Led the mobile app's part of the checkout redesign", not "Led the checkout redesign".
+- **Describe security work safely.** Give the type of flaw, what it could have allowed, and that the user fixed it: "Found and fixed a SQL injection flaw in the order API that could have exposed customer addresses." Never the technique, the affected parameter or page, or anything that would help someone reproduce it, and don't frame it in a way that makes a former employer look careless. Facts handed back to the work-history doc stay just as general, because that doc is read back as a source.
 
 ## 7. Tailoring to a posting
 
@@ -166,7 +206,7 @@ Hiring managers want candidates to *prove* AI skills, not just list them.
 - **Proof, not a tool name.** Don't list "ChatGPT" as a skill. Write "Automated the weekly customer report with AI."
 - Favor role-relevant AI skills (AI-assisted reporting, AI data cleanup) over general ones.
 - Proof hiring managers accept: applying it in an interview or task, work examples or outcomes, and certifications or courses.
-- **Where it's true, make the first bullet under each role an AI-related result.** Example: "Cut weekly customer-feedback reporting from 2 hours to 30 minutes by using Claude Code to build a shared database of recurring issues." When building a resume, ask about AI results for every role in the last 5 years, so none is missed. Lead with one only where a true, relevant result exists. Never force one.
+- **Where it's true, make the first bullet under each role an AI-related result.** Example: "Cut weekly customer-feedback reporting from 2 hours to 30 minutes by using Claude Code to build a shared database of recurring issues." When building a resume, ask about AI results for every role in the last 5 years, so none is missed. Lead with one only where a true, relevant result exists. Never force one. The lead bullet is one AI result, not all of them: other AI work gets its own bullets (section 6).
 - **No work example yet?** Do a small project, list it under Projects, and link to it (GitHub or a portfolio) so it's easy to inspect.
 
 ## 9. Using AI on a resume, and the voice pass

@@ -161,9 +161,13 @@ Rules:
   - Right: "Rewrote the onboarding guide and paired with each new hire through their first week."
 - **When rewriting a bullet, never add or change a fact or number.**
 - **Start with the verb.** No "I", "my" or "we" in bullets: "Coached the team...", not "Coached my team...". Name the user's own actions rather than hiding behind the team.
-- **Credit the builder.** A lead or manager gets credit for what they did (led, coached, got approved, had the team build), never for work a report did. Ask who built it when the sources don't say.
+- **Use a strong, honest verb.** The first word carries the bullet, so make it a specific action: built, designed, cut, led, instituted, secured, championed. Weak verbs say something happened near the user, not what they did: got, gave, made, ran, did, had, helped, worked on, handled, was responsible for. Don't open more than two bullets in one role with the same verb. The verb must still match what the user did (see "Credit the builder"), and skip buzzwords like "spearheaded", "leveraged" or "synergized" (section 9).
+  - Weak: "Got the offline mode prioritized for the next release."
+  - Strong: "Secured priority for offline mode in the next release."
+  - When a result is the strongest part of a bullet, it can lead: "Sustained a 95% on-time release rate across 12 monthly releases."
+- **Credit the builder.** A lead or manager gets credit for what they did (led, coached, championed, secured approval, had the team build), never for work a report did. Ask who built it when the sources don't say.
   - Wrong: "Built the inventory forecasting service." (a report built it)
-  - Right: "Coached a direct report through building the inventory forecasting service, and got it prioritized."
+  - Right: "Coached a direct report through building the inventory forecasting service, and secured priority for it."
   - When the user set up the conditions and others built the results (hack days, a mentoring program), claim the program and show what came of it, credited to the people who built it: "Started monthly hack days, leading to engineer-built tools such as a test-data generator." Never claim the tools themselves.
 - **Don't inflate scope.** Say how many teams the user led, separately from the teams they worked across. Cross-team work isn't managing those teams.
   - On a multi-team project, name the part the user led: "Led the mobile app's part of the checkout redesign", not "Led the checkout redesign".

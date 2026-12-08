@@ -153,6 +153,12 @@ Rules:
 - **Results, not duties.**
   - Bad: "Responsible for planning social media campaigns"
   - Good: "Drove a 30% year-over-year increase in short-form views within 2 months"
+- **Order bullets by what readers see first.** Readers skim the first 2-3 bullets of a role and may skip the rest.
+  - The first bullet says the most about the role. For a lead or manager role, that's the team and what it owned: "Led the 6-engineer Fulfillment team, which owned the warehouse routing service and its API." For an individual contributor role, it's the strongest result.
+  - Put a result in the next bullet or two, so the top of the role isn't all scope.
+  - For roles in the last 5 years, put the strongest true AI bullet near the top, usually in the first three. It doesn't have to be first: a role that opens on a small AI detail looks forced. Spread the other AI bullets out instead of stacking them together.
+  - Order the rest by strength.
+- **Keep keyword bullets.** A smaller bullet can earn its place by naming a tool or term recruiters search for, such as LLM, observability, Langfuse, Kafka or Salesforce. AI terms are especially worth keeping, because they show AI and prompt-engineering experience in words a search will find. The work behind the keyword must be real (section 7). If the bullet has no result, it can sit lower in the role, and the term also goes in Skills.
 - **Metrics are more than revenue**: time saved, speed, scale, accuracy, error rate, team size. The field file lists the metrics that profession uses.
 - To find metrics, ask the user clarifying questions for each experience rather than guessing.
 - **Use only numbers the user is sure of.** A guessed range ("maybe 10-20 people") stays off the resume. A firm minimum ("at least 3 teams") can be used as the number.

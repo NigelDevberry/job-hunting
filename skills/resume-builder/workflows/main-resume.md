@@ -69,8 +69,8 @@ answers. If the user declines, keep the facts for step 6.
 Build the resume from `../templates/resume.md`:
 
 1. The headline and summary cover the confirmed target roles, per "Headline and summary" in guidelines section 4: role titles only, then 2-3 short, general sentences.
-2. Write each bullet as Verb + Content + Result, one accomplishment per bullet (guidelines, section 6). Lead each recent role with an AI result where a true one exists.
-3. Keep to the length rule. Cut the weakest bullets first, never a whole recent role.
+2. Write each bullet as Verb + Content + Result, one accomplishment per bullet (guidelines, section 6). Order each role's bullets per "Order bullets" in guidelines section 6: the first bullet says the most about the role, and the strongest true AI bullet goes near the top.
+3. Keep to the length rule. Cut the weakest bullets first, never a whole recent role. A bullet that carries a searched-for keyword isn't the weakest just because it has no number.
 4. Carry over the latest main resume's edits (guidelines, section 3).
 5. Run the voice pass.
 

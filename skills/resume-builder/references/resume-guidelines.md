@@ -167,7 +167,7 @@ Rules:
   - Right: "Rewrote the onboarding guide and paired with each new hire through their first week."
 - **When rewriting a bullet, never add or change a fact or number.**
 - **Start with the verb.** No "I", "my" or "we" in bullets: "Coached the team...", not "Coached my team...". Name the user's own actions rather than hiding behind the team.
-- **Use a strong, honest verb.** The first word carries the bullet, so make it a specific action: built, designed, cut, led, instituted, secured, championed. Weak verbs say something happened near the user, not what they did: got, gave, made, ran, did, had, helped, worked on, handled, was responsible for. Don't open more than two bullets in one role with the same verb. The verb must still match what the user did (see "Credit the builder"), and skip buzzwords like "spearheaded", "leveraged" or "synergized" (section 9).
+- **Use a strong, honest verb.** The first word carries the bullet, so make it a specific action: built, designed, cut, led, instituted, secured, championed. Weak verbs say something happened near the user, not what they did: got, gave, made, ran, did, had, helped, worked on, handled, was responsible for. Don't repeat an opening verb within a role. Across roles is fine. The verb must still match what the user did (see "Credit the builder"), and skip buzzwords like "spearheaded", "leveraged" or "synergized" (section 9).
   - Weak: "Got the offline mode prioritized for the next release."
   - Strong: "Secured priority for offline mode in the next release."
   - When a result is the strongest part of a bullet, it can lead: "Sustained a 95% on-time release rate across 12 monthly releases."
